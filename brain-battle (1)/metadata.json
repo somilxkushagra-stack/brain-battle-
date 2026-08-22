@@ -1,0 +1,7 @@
+{
+  "name": "BRAIN BATTLE",
+  "description": "An AI-powered futuristic brain challenge game testing mental math, logic, pattern recognition, memory, and reaction against the AI Game Master.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
